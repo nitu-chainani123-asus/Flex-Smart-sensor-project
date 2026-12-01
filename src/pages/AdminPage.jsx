@@ -3,6 +3,7 @@ import { useState } from 'react'
 import AdminSidebar from '../components/AdminSidebar'
 import AdminDashboard from './AdminDashboard'
 import AdminUserManagement from './Adminusermanagement'
+import SystemMonitoring from './SystemMonitoring'
 
 function AdminPage() {
   const [activePage, setActivePage] = useState('Dashboard Overview')
@@ -72,6 +73,8 @@ function AdminPage() {
           {activePage === 'User Management' && (
             <AdminUserManagement users={users} setUsers={setUsers} />
           )}
+
+          {activePage === 'System Monitoring' && <SystemMonitoring />}
 
 </div>
       </main>

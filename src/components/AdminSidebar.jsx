@@ -3,6 +3,7 @@ function AdminSidebar({ activePage, setActivePage }) {
   const menuItems = [
   { name: 'Dashboard Overview', icon: '⌂' },
   { name: 'User Management', icon: '♙' },
+  { name: 'System Monitoring', icon: '⌁' },
 ]
 
   return (
