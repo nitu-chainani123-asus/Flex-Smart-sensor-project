@@ -5,6 +5,8 @@ function PhysioSidebar({ activePage, setActivePage }) {
     { name: 'My Patients', icon: '♙' },
     { name: 'Patient Details', icon: '▤' },
     { name: 'Assessment Analysis', icon: '▥' },
+    { name: 'Professional Reports', icon: '▤' },
+    { name: 'My Profile', icon: '♙' },
 ]
 
   return (

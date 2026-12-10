@@ -4,6 +4,7 @@ function AdminSidebar({ activePage, setActivePage }) {
   { name: 'Dashboard Overview', icon: '⌂' },
   { name: 'User Management', icon: '♙' },
   { name: 'System Monitoring', icon: '⌁' },
+  { name: 'Device Management', icon: '▣' },
 ]
 
   return (

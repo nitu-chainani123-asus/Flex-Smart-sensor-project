@@ -4,6 +4,7 @@ import AdminSidebar from '../components/AdminSidebar'
 import AdminDashboard from './AdminDashboard'
 import AdminUserManagement from './Adminusermanagement'
 import SystemMonitoring from './SystemMonitoring'
+import AdminDevice from './admindevice'
 
 function AdminPage() {
   const [activePage, setActivePage] = useState('Dashboard Overview')
@@ -75,6 +76,8 @@ function AdminPage() {
           )}
 
           {activePage === 'System Monitoring' && <SystemMonitoring />}
+
+          {activePage === 'Device Management' && (<AdminDevice />)}
 
 </div>
       </main>
