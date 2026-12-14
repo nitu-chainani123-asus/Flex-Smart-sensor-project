@@ -1,4 +1,4 @@
-
+const cors = require("cors");
 const express = require('express')
 const db = require('./db')
 
@@ -10,6 +10,9 @@ const app = express()
 const PORT = process.env.PORT || 5000
 
 app.use(express.json())
+app.use(cors({
+  origin: 'http://localhost:5173'
+}));
 
 // Patient routes
 app.use('/api/patients', patientRoutes)
