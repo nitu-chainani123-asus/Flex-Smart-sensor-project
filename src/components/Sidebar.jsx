@@ -7,6 +7,7 @@ function Sidebar({ activePage, setActivePage }) {
     { name: 'Help Centre', icon: '?' },
     { name: 'Assessment Details', icon: '▤' },
     { name: 'Assessment Report', icon: '▥' },
+    { name: 'My Profile', icon: '♙' },
   ]
 
   return (

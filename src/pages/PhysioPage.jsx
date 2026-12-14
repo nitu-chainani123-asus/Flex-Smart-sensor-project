@@ -5,6 +5,8 @@ import MyPatients from './MyPatients'
 import PatientDetails from './PatientDetails'
 import PhysioDashboard from './PhysioDashboard'
 import PhysioAssessment from './Physioassessment'
+import PhysioReport from './physioreport'
+import PhysiotherapistProfile from './physiotherapistprofile'
 
 function PhysioPage() {
   const [activePage, setActivePage] = useState('My Patients')
@@ -32,6 +34,8 @@ function PhysioPage() {
           )}
           {activePage === 'Dashboard Overview' && <PhysioDashboard />}
           {activePage === 'Assessment Analysis' && <PhysioAssessment />}
+          {activePage === 'Professional Reports' && <PhysioReport />}
+          {activePage === 'My Profile' && <PhysiotherapistProfile />}
         </div>
       </main>
     </div>

@@ -6,6 +6,7 @@ import PhysioPage from './pages/PhysioPage'
 import LiveMonitoring from './pages/LiveMonitoring'
 import UserAssessment from './pages/userassessment'
 import UserReport from './pages/userreport'
+import Userprofile from './pages/userprofile'
 const exercises = [
   { name: 'Knee Flexion', detail: '3 sets × 15 reps', status: 'Completed', icon: '✓' },
   { name: 'Quadriceps Stretch', detail: '3 sets × 20 seconds', status: 'Completed', icon: '✓' },
@@ -435,7 +436,9 @@ if (previewRole === 'Physiotherapist') {
               <UserReport />
             )}
               {activePage === 'Live Monitoring' && <LiveMonitoring />}
-          
+
+              {activePage === 'My Profile' && <Userprofile />}
+      
         </main>
       </div>
     </div>
